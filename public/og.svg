@@ -1,0 +1,25 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#070B14"/>
+  <circle cx="198" cy="94" r="240" fill="#43B8BA" fill-opacity="0.22"/>
+  <circle cx="1050" cy="160" r="280" fill="#EB6E25" fill-opacity="0.16"/>
+  <path d="M0 478C172 396 273 452 421 386C562 323 643 196 801 244C958 292 1049 440 1200 356V630H0V478Z" fill="url(#paint0_linear)" fill-opacity="0.42"/>
+  <rect x="92" y="86" width="1016" height="458" rx="34" fill="#111827" fill-opacity="0.64" stroke="white" stroke-opacity="0.12"/>
+  <rect x="136" y="134" width="72" height="72" rx="22" fill="url(#paint1_linear)"/>
+  <text x="238" y="166" fill="#F9FAFB" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700">Finora Analytics</text>
+  <text x="238" y="202" fill="#9CA3AF" font-family="Inter, Arial, sans-serif" font-size="20">Premium Full Stack Finance Dashboard</text>
+  <text x="136" y="322" fill="#F9FAFB" font-family="Inter, Arial, sans-serif" font-size="72" font-weight="800" letter-spacing="-2">Financial analytics</text>
+  <text x="136" y="402" fill="#43B8BA" font-family="Inter, Arial, sans-serif" font-size="72" font-weight="800" letter-spacing="-2">with product polish.</text>
+  <text x="140" y="478" fill="#9CA3AF" font-family="Inter, Arial, sans-serif" font-size="24">Next.js 15 · Prisma · PostgreSQL · Auth.js · Recharts</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="0" x2="1200" y1="630" y2="186" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#176A74"/>
+      <stop offset="0.48" stop-color="#43B8BA"/>
+      <stop offset="1" stop-color="#EB6E25"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear" x1="136" x2="208" y1="134" y2="206" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#176A74"/>
+      <stop offset="0.52" stop-color="#43B8BA"/>
+      <stop offset="1" stop-color="#EB6E25"/>
+    </linearGradient>
+  </defs>
+</svg>
