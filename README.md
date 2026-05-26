@@ -38,9 +38,16 @@ camila@finora.dev
 Finora2026!
 ```
 
-If you use Supabase, Neon or Railway, replace `DATABASE_URL` in `.env`, then run:
+If you use Supabase, Neon or Railway, replace `DATABASE_URL` and `DIRECT_URL` in `.env`, then run:
 
 ```bash
 npm run db:push
 npm run db:seed
+```
+
+For Supabase:
+
+```text
+DATABASE_URL="Transaction pooler URI"
+DIRECT_URL="Direct connection URI"
 ```
